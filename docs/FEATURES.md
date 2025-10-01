@@ -9,6 +9,7 @@
 ## Race
 > 경기 수행
 - cars : 경기에 참여하는 car 목록
+- round : 경기 시도 횟수
 - playRound : 한 라운드를 수행
 - playAllRound : 전체 라운드 수행하는 함수
 
