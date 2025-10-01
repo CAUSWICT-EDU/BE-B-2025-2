@@ -32,6 +32,7 @@ public class Race {
     }
 
     public void playAllRound(){
+        System.out.println("실행 결과");
         for (int i = 0; i < round; i++) {
             playRound();
             System.out.println();
