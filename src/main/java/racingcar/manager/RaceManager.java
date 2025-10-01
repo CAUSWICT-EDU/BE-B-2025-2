@@ -28,3 +28,5 @@ public class RaceManager {
         System.out.println("게임 관리자 초기화 완료"); // 임시 텍스트
     }
 
+    }
+
