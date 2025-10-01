@@ -1,3 +1,4 @@
+// view/InputView.java
 package racingcar.view;
 
 import camp.nextstep.edu.missionutils.Console;
@@ -20,8 +21,8 @@ public class InputView {
         String[] names = input.split(",");
 
         for (String name : names) {
-            // Car 생성자에서 이름 길이(5자 이하) 유효성 검사를 하니까, 여기서는 Car 객체 생성만 하는걸로.
-            carList.add(new Car(name.trim()));
+            // trim 하지 말고 그대로 전달 - Car 생성자에서 검증하도록
+            carList.add(new Car(name));
         }
 
         // 추가 유효성 검사: 최소 1대 이상의 자동차가 있는지 확인. 1대만 있으면 그 1대가 우승자.

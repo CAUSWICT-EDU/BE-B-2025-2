@@ -1,3 +1,4 @@
+// model/Car.java
 package racingcar.model;
 
 import java.util.ArrayList;

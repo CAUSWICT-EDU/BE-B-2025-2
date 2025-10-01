@@ -1,3 +1,4 @@
+// view/OutputView.java
 package racingcar.view;
 
 import racingcar.model.Car;
