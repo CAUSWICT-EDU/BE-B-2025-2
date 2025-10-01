@@ -11,17 +11,10 @@ public class Car {
         loc = 0;
     }
 
-    public void move(){
-        if ( Randoms.pickNumberInRange(0, 9) >= 4)
-            loc++;
-    }
-
-    // test를 위한 move 와 clear 함수
     public void move(int num){
         if(num>=4)
             loc++;
     }
-
 
     public int getLoc(){
         return loc;
